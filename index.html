@@ -536,7 +536,7 @@ function show(){const e=L.q[L.i];pick=null;L.cast=(L.cast+(L.i?1:0))%CAST.length
  }
  else{ /* tiles + listen */
   const it=e.s[0];let chosen=[];
-  const prompt=e.t==='listen'?`<h3>Tap what you hear</h3><div class="listen">${charHTML(L.cast)}<div class="big"><button class="spk" data-hear="${esc(it)}" aria-label="Play">${I.spk}</button><button class="spk sm" id="slow" aria-label="Play slowly">${I.slow}</button></div>`
+  const prompt=e.t==='listen'?`<h3>Tap what you hear</h3><div class="listen">${charHTML(L.cast)}<div class="big"><button class="spk" data-hear="${esc(it)}" aria-label="Play">${I.spk}</button><button class="spk sm" id="slow" aria-label="Play slowly">${I.slow}</button></div></div>`
    :e.dir==='en'?`<h3>Translate this sentence</h3>${bubble(`<button class="spk" data-hear="${esc(it)}" aria-label="Hear">${I.spk}</button><span>${it.split(' ').map(w=>`<span class="w" data-hear="${esc(w)}">${esc(w)}</span>`).join(' ')}</span>`)}`
    :`<h3>Write this in Italian</h3>${bubble(`<span>${esc(e.s[1])}</span>`)}`;
   ex.innerHTML=prompt+`<div class="ans" id="ans"></div><div class="bank" id="bank">${e.bank.map((w,k)=>`<button class="tile" data-b="${k}">${withIc(w)}</button>`).join('')}</div>`;
