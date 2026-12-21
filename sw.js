@@ -1,6 +1,6 @@
 // Parla service worker: makes the app open offline.
 // Bump VERSION every time you change index.html so phones pick up the update.
-const VERSION = 'parla-v3';
+const VERSION = 'parla-v4';
 const SHELL = ['./', './index.html', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'];
 
